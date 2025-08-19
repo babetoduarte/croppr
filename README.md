@@ -21,9 +21,19 @@ To use croppr, first you must install the required dependencies:
 $ pip install argparse geopandas pandas pathlib shapely
 ```
 
+Then, clone this repository:
+```bash
+$ git clone https://github.com/babetoduarte/croppr.git
+```
+
+Navigate to croppr's project folder:
+```bash
+$ cd croppr
+```
+
 Then you can invoke the tool to crop your CSV data to the extents deefined in a Shapefile (in this case the included CONUS shapefile):
 
-```shell
+```bash
 $ python croppr.py -i /<PATH_TO>/<CSV_POINTS_FILE>.csv -m ./data/mask/CONUS_cb_2018_us_nation_5m.shp -o /<PATH_TO>/<OUTPUT_CSV_FILE>.csv --verbose
 ```
 
