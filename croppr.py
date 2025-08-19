@@ -8,7 +8,6 @@ from pathlib import Path
 
 
 def main(args: ArgumentParser):
-    print("Hello from croppr!")
 
     # Handle input file
     input_file = Path(args.input)
